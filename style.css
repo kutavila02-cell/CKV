@@ -212,3 +212,63 @@ footer{
     font-size:28px;
     font-weight:bold;
 }
+/* ===== Hero professionnel ===== */
+
+.hero{
+    max-width:1200px;
+    margin:60px auto;
+    padding:40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h2{
+    font-size:48px;
+    line-height:1.2;
+    color:#111827;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:20px;
+    color:#4b5563;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.hero-image{
+    flex:1;
+    height:300px;
+    background:#eaf2ff;
+    border-radius:25px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:120px;
+}
+
+
+/* Adaptation téléphone */
+
+@media(max-width:768px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text h2{
+        font-size:34px;
+    }
+
+    .hero-image{
+        width:100%;
+    }
+
+}
