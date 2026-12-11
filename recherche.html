@@ -1,48 +1,47 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recherche KRYS</title>
+    <title>Recherche - CKV</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<nav>
-    <a href="index.html">Accueil</a>
-    <a href="recherche.html">Recherche</a>
-    <a href="profil.html">Mon activité</a>
-    <a href="connexion.html">Connexion</a>
-</nav>
-
 <header>
-    <h1>Trouver une activité</h1>
-    <p>Recherchez des entreprises et services disponibles sur KRYS.</p>
+    <h1>CKV</h1>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="dashboard.html">Tableau de bord</a>
+        <a href="recherche.html">Recherche</a>
+        <a href="profil.html">Profil</a>
+    </nav>
 </header>
 
-<section>
+<section class="recherche">
 
-    <input type="text" placeholder="Rechercher une activité...">
+    <h2>Recherche</h2>
 
-    <br><br>
+    <input
+        type="search"
+        placeholder="Rechercher un client, un produit, une facture..."
+    >
 
-    <select>
-        <option>Choisir une catégorie</option>
-        <option>Commerce</option>
-        <option>Services</option>
-        <option>Artisanat</option>
-    </select>
-
-    <br><br>
-
-    <button>
+    <button type="submit">
         Rechercher
     </button>
 
 </section>
 
-</body>
+<section class="resultats">
 
+    <h3>Résultats</h3>
+
+    <p>Les résultats de votre recherche s'afficheront ici.</p>
+
+</section>
+
+</body>
 </html>
