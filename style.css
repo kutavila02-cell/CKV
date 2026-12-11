@@ -272,3 +272,28 @@ footer{
     }
 
 }
+/* ===== Aperçu application CKV ===== */
+
+.dashboard-preview{
+    background:white;
+    width:90%;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+.box{
+    background:#f5f7fa;
+    padding:18px;
+    margin:15px 0;
+    border-radius:12px;
+    font-size:18px;
+    color:#333;
+}
+
+.box strong{
+    display:block;
+    margin-top:8px;
+    font-size:28px;
+    color:#0b5ed7;
+}
