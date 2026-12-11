@@ -19,7 +19,11 @@
 <div class="app">
 
 
+
+<!-- MENU -->
+
 <aside class="sidebar">
+
 
 <div class="brand">
 
@@ -32,39 +36,53 @@ Gestion intelligente
 </div>
 
 
+
 <nav>
 
 <a href="dashboard.html">
 🏠 Tableau de bord
 </a>
 
+
 <a href="produits.html" class="active">
 📦 Produits
 </a>
+
 
 <a href="#">
 👥 Clients
 </a>
 
+
 <a href="#">
 🛒 Ventes
 </a>
+
 
 <a href="#">
 🧾 Factures
 </a>
 
+
 <a href="#">
 💰 Dépenses
 </a>
+
 
 <a href="#">
 📊 Rapports
 </a>
 
+
 <a href="#">
 🤖 Assistant IA
 </a>
+
+
+<a href="#">
+⚙️ Paramètres
+</a>
+
 
 </nav>
 
@@ -75,10 +93,16 @@ Gestion intelligente
 
 
 
+
+<!-- CONTENU -->
+
+
 <main class="dashboard-content">
 
 
-<div class="topbar">
+
+<header class="topbar">
+
 
 <div>
 
@@ -86,9 +110,11 @@ Gestion intelligente
 Gestion des produits 📦
 </h1>
 
+
 <p>
-Ajoutez et gérez votre stock.
+Ajoutez, modifiez et contrôlez votre stock.
 </p>
+
 
 </div>
 
@@ -98,22 +124,75 @@ Ajoutez et gérez votre stock.
 </button>
 
 
-</div>
+</header>
 
 
 
+
+
+
+
+<!-- FORMULAIRE -->
 
 
 <section class="activity">
 
 
 <h2>
-Liste des produits
+Ajouter un produit
+</h2>
+
+
+
+<div class="product-form">
+
+
+<input type="text" placeholder="Nom du produit">
+
+
+<input type="text" placeholder="Catégorie">
+
+
+<input type="number" placeholder="Prix d'achat">
+
+
+<input type="number" placeholder="Prix de vente">
+
+
+<input type="number" placeholder="Quantité en stock">
+
+
+<button>
+Enregistrer le produit
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- STOCK -->
+
+
+<section class="activity">
+
+
+<h2>
+Stock des produits
 </h2>
 
 
 
 <div class="table">
+
 
 
 <div class="row">
@@ -123,51 +202,93 @@ Produit
 </b>
 
 <b>
-Prix
+Prix vente
 </b>
 
 <b>
 Stock
 </b>
 
+
 </div>
 
 
 
+
+
 <div class="row">
+
 
 <span>
 Ordinateur HP
 </span>
 
+
 <span>
 650 $
 </span>
 
+
 <span>
-12
+12 unités
 </span>
 
+
 </div>
+
+
+
 
 
 
 
 <div class="row">
 
+
 <span>
 Téléphone Samsung
 </span>
+
 
 <span>
 300 $
 </span>
 
+
 <span>
-5
+5 unités ⚠️
 </span>
 
+
 </div>
+
+
+
+
+
+
+
+
+<div class="row">
+
+
+<span>
+Accessoires téléphone
+</span>
+
+
+<span>
+20 $
+</span>
+
+
+<span>
+85 unités
+</span>
+
+
+</div>
+
 
 
 
@@ -180,10 +301,101 @@ Téléphone Samsung
 
 
 
+
+
+
+<!-- RESUME -->
+
+
+<section class="dashboard-grid">
+
+
+<div class="panel">
+
+
+<h2>
+📦 Total produits
+</h2>
+
+
+<strong>
+320
+</strong>
+
+
+<p>
+Produits enregistrés
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="panel">
+
+
+<h2>
+⚠️ Stock faible
+</h2>
+
+
+<strong>
+8
+</strong>
+
+
+<p>
+Produits à commander
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="panel">
+
+
+<h2>
+💰 Valeur stock
+</h2>
+
+
+<strong>
+25 000 $
+</strong>
+
+
+<p>
+Valeur totale
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
 </main>
 
 
 </div>
+
+
+
+
+<script src="script.js"></script>
 
 
 </body>
