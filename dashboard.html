@@ -1,42 +1,304 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CKV</title>
+
+<title>CKV - Tableau de bord</title>
+
 <link rel="stylesheet" href="style.css">
+
 </head>
+
 
 <body>
 
+
 <div class="app">
+
+
+    <!-- MENU GAUCHE -->
 
     <aside class="sidebar">
 
-        <h2>CKV</h2>
 
-        <a href="#">🏠 Tableau de bord</a>
-        <a href="#">📦 Produits</a>
-        <a href="#">👥 Clients</a>
-        <a href="#">🛒 Ventes</a>
-        <a href="#">🧾 Factures</a>
-        <a href="#">💰 Dépenses</a>
-        <a href="#">📈 Rapports</a>
-        <a href="#">🤖 IA</a>
-        <a href="#">⚙️ Paramètres</a>
+        <div class="brand">
+
+            <h2>CKV</h2>
+
+            <p>
+                Gestion intelligente
+            </p>
+
+        </div>
+
+
+
+        <nav>
+
+
+            <a href="#" class="active">
+                🏠 Tableau de bord
+            </a>
+
+
+            <a href="#">
+                📦 Produits
+            </a>
+
+
+            <a href="#">
+                👥 Clients
+            </a>
+
+
+            <a href="#">
+                🛒 Ventes
+            </a>
+
+
+            <a href="#">
+                🧾 Factures
+            </a>
+
+
+            <a href="#">
+                💰 Dépenses
+            </a>
+
+
+            <a href="#">
+                📈 Rapports
+            </a>
+
+
+            <a href="#">
+                🤖 Assistant IA
+            </a>
+
+
+            <a href="#">
+                ⚙️ Paramètres
+            </a>
+
+
+        </nav>
+
 
     </aside>
 
-    <main>
 
-        <h1>Bonjour 👋</h1>
-        <p>Bienvenue sur CKV.</p>
+
+
+
+    <!-- CONTENU -->
+
+    <main class="dashboard-content">
+
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>
+                    Bonjour 👋
+                </h1>
+
+                <p>
+                    Voici un aperçu de votre activité aujourd'hui.
+                </p>
+
+            </div>
+
+
+            <button>
+                + Nouvelle vente
+            </button>
+
+
+        </header>
+
+
+
+
+
+        <!-- STATISTIQUES -->
+
+
+        <section class="stats">
+
+
+            <div class="stat-card">
+
+                <span>
+                    💰
+                </span>
+
+                <h3>
+                    Chiffre d'affaires
+                </h3>
+
+                <strong>
+                    12 500 $
+                </strong>
+
+            </div>
+
+
+
+
+            <div class="stat-card">
+
+                <span>
+                    🛒
+                </span>
+
+                <h3>
+                    Ventes
+                </h3>
+
+                <strong>
+                    245
+                </strong>
+
+            </div>
+
+
+
+
+            <div class="stat-card">
+
+                <span>
+                    📦
+                </span>
+
+                <h3>
+                    Produits
+                </h3>
+
+                <strong>
+                    320
+                </strong>
+
+            </div>
+
+
+
+
+            <div class="stat-card">
+
+                <span>
+                    📈
+                </span>
+
+                <h3>
+                    Bénéfices
+                </h3>
+
+                <strong>
+                    4 200 $
+                </strong>
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+
+        <!-- ACTIVITE RECENTE -->
+
+
+        <section class="activity">
+
+
+            <h2>
+                Activité récente
+            </h2>
+
+
+            <div class="table">
+
+
+                <div class="row">
+
+                    <b>
+                        Produit
+                    </b>
+
+                    <b>
+                        Client
+                    </b>
+
+                    <b>
+                        Montant
+                    </b>
+
+                </div>
+
+
+
+                <div class="row">
+
+                    <span>
+                        Ordinateur HP
+                    </span>
+
+                    <span>
+                        Client A
+                    </span>
+
+                    <span>
+                        650 $
+                    </span>
+
+                </div>
+
+
+
+
+                <div class="row">
+
+                    <span>
+                        Téléphone Samsung
+                    </span>
+
+                    <span>
+                        Client B
+                    </span>
+
+                    <span>
+                        300 $
+                    </span>
+
+                </div>
+
+
+
+            </div>
+
+
+        </section>
+
+
 
     </main>
 
+
+
 </div>
+
+
 
 <script src="script.js"></script>
 
+
 </body>
+
 </html>
