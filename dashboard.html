@@ -3,68 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard - CKV</title>
+    <title>CKV Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <h1>CKV</h1>
+<div class="dashboard">
 
-    <nav>
-        <a href="dashboard.html">Accueil</a>
-        <a href="clients.html">Clients</a>
-        <a href="produits.html">Produits</a>
-        <a href="ventes.html">Ventes</a>
-        <a href="profil.html">Profil</a>
-    </nav>
-</header>
+    <aside class="menu">
 
-<section>
+        <h2>CKV</h2>
 
-    <h2>Bienvenue sur votre tableau de bord</h2>
+        <a href="#">🏠 Tableau de bord</a>
+        <a href="#">📦 Produits</a>
+        <a href="#">👥 Clients</a>
+        <a href="#">🛒 Ventes</a>
+        <a href="#">🧾 Factures</a>
+        <a href="#">💸 Dépenses</a>
+        <a href="#">📊 Rapports</a>
+        <a href="#">🤖 Assistant IA</a>
+        <a href="#">⚙️ Paramètres</a>
 
-    <div class="carte">
-        <h3>💰 Ventes du jour</h3>
-        <p>0 $</p>
-    </div>
+    </aside>
 
-    <div class="carte">
-        <h3>📦 Produits</h3>
-        <p>0 produit</p>
-    </div>
+    <main class="contenu">
 
-    <div class="carte">
-        <h3>👥 Clients</h3>
-        <p>0 client</p>
-    </div>
+        <h1>Tableau de bord</h1>
 
-    <div class="carte">
-        <h3>📄 Factures</h3>
-        <p>0 facture</p>
-    </div>
+        <div class="cartes">
 
-</section>
+            <div class="carte">
+                <h3>💰 Ventes</h3>
+                <p>0 $</p>
+            </div>
 
-<section>
+            <div class="carte">
+                <h3>📦 Produits</h3>
+                <p>0</p>
+            </div>
 
-    <div class="carte">
-        <h3>🤖 Assistant CKV</h3>
+            <div class="carte">
+                <h3>👥 Clients</h3>
+                <p>0</p>
+            </div>
 
-        <p>
-            Bonjour 👋<br><br>
+            <div class="carte">
+                <h3>🧾 Factures</h3>
+                <p>0</p>
+            </div>
 
-            Je suis votre assistant intelligent.
+        </div>
 
-            Je vais bientôt vous aider à gérer votre entreprise,
-            analyser vos ventes, surveiller votre stock et vous
-            donner des conseils pour développer votre activité.
-        </p>
+        <div class="carte">
+            <h2>🤖 Assistant CKV</h2>
+            <p>Bienvenue. Je serai votre assistant intelligent.</p>
+        </div>
 
-    </div>
+    </main>
 
-</section>
+</div>
 
 <script src="script.js"></script>
 
