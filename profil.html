@@ -1,45 +1,52 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profil KRYS</title>
+    <title>Mon Profil - CKV</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<nav>
-    <a href="index.html">Accueil</a>
-    <a href="profil.html">Mon activité</a>
-    <a href="connexion.html">Connexion</a>
-</nav>
-
 <header>
-    <h1>Mon activité</h1>
-    <p>Présentez votre entreprise aux clients.</p>
+    <h1>CKV</h1>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="dashboard.html">Tableau de bord</a>
+        <a href="profil.html">Mon profil</a>
+    </nav>
 </header>
 
-<section>
+<section class="profil">
 
-    <h2>Nom de l'activité</h2>
-    <p>Boutique ou entreprise</p>
+    <h2>Mon profil</h2>
 
-    <h3>Catégorie</h3>
-    <p>Commerce - Services - Artisanat</p>
+    <form>
 
-    <h3>Description</h3>
-    <p>
-        Présentez vos produits, vos services
-        et ce qui vous rend unique.
-    </p>
+        <label>Nom complet</label><br>
+        <input type="text" placeholder="Votre nom"><br><br>
 
-    <h3>Contact</h3>
-    <p>Téléphone : +000 000 000</p>
+        <label>Entreprise</label><br>
+        <input type="text" placeholder="Nom de votre entreprise"><br><br>
+
+        <label>Email</label><br>
+        <input type="email" placeholder="Votre email"><br><br>
+
+        <label>Téléphone</label><br>
+        <input type="tel" placeholder="Votre numéro"><br><br>
+
+        <label>Adresse</label><br>
+        <input type="text" placeholder="Votre adresse"><br><br>
+
+        <button type="submit">
+            Enregistrer les modifications
+        </button>
+
+    </form>
 
 </section>
 
 </body>
-
 </html>
