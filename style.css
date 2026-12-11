@@ -8,10 +8,12 @@
 
 body{
     font-family:Arial, Helvetica, sans-serif;
-    background:#f5f7fa;
+    background:#f7f9fc;
     color:#333;
 }
-/* ===== En-tête professionnel ===== */
+
+
+/* ===== HEADER ===== */
 
 header{
     background:white;
@@ -23,15 +25,22 @@ header{
     max-width:1200px;
     margin:auto;
     display:flex;
-    align-items:center;
     justify-content:space-between;
+    align-items:center;
 }
 
 .logo h1{
-    font-size:32px;
     color:#0b5ed7;
+    font-size:34px;
     font-weight:800;
 }
+
+.logo span{
+    display:block;
+    font-size:12px;
+    color:#666;
+}
+
 
 nav{
     display:flex;
@@ -40,260 +49,254 @@ nav{
 }
 
 nav a{
-    color:#333;
     text-decoration:none;
-    font-size:16px;
+    color:#333;
     font-weight:600;
 }
+
 
 nav a:hover{
     color:#0b5ed7;
 }
+
 
 .nav-btn{
     background:#0b5ed7;
     color:white !important;
-    padding:12px 22px;
-    border-radius:8px;
-}
-
-.nav-btn:hover{
-    background:#0949a5;
-}
-/* ===== Menu ===== */
-
-nav{
-    margin-top:20px;
-}
-
-nav a{
-    color:white;
-    text-decoration:none;
-    margin:0 15px;
-    font-weight:bold;
-    font-size:17px;
-}
-
-nav a:hover{
-    text-decoration:underline;
-}
-
-/* ===== Sections ===== */
-
-section{
-    max-width:1000px;
-    margin:40px auto;
-    padding:20px;
-}
-
-/* ===== Boutons ===== */
-
-button,
-.btn{
-    display:inline-block;
-    background:#0b5ed7;
-    color:white;
     padding:12px 25px;
-    border:none;
     border-radius:8px;
-    text-decoration:none;
-    cursor:pointer;
-    font-size:16px;
 }
 
-button:hover,
-.btn:hover{
-    background:#0949a5;
-}
 
-/* ===== Formulaires ===== */
+/* ===== HERO ===== */
 
-form{
-    max-width:450px;
-    margin:auto;
-    background:white;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.1);
-}
-
-input{
-    width:100%;
-    padding:12px;
-    margin:10px 0;
-    border:1px solid #ccc;
-    border-radius:8px;
-    font-size:16px;
-}
-
-input:focus{
-    outline:none;
-    border-color:#0b5ed7;
-}
-
-/* ===== Cartes ===== */
-
-.carte{
-    background:white;
-    padding:20px;
-    margin:20px 0;
-    border-radius:10px;
-    box-shadow:0 3px 10px rgba(0,0,0,0.1);
-}
-
-/* ===== Pied de page ===== */
-
-footer{
-    background:#222;
-    color:white;
-    text-align:center;
-    padding:20px;
-    margin-top:40px;
-}
-/* ===== DASHBOARD ===== */
-
-.dashboard{
-    display:flex;
-    min-height:100vh;
-}
-
-.menu{
-    width:250px;
-    background:#0b5ed7;
-    color:white;
-    padding:25px;
-}
-
-.menu h2{
-    margin-bottom:30px;
-    text-align:center;
-}
-
-.menu a{
-    display:block;
-    color:white;
-    text-decoration:none;
-    padding:12px;
-    margin:8px 0;
-    border-radius:8px;
-    transition:0.3s;
-}
-
-.menu a:hover{
-    background:rgba(255,255,255,0.2);
-}
-
-.contenu{
-    flex:1;
-    padding:30px;
-    background:#f4f6f9;
-}
-
-.cartes{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-    gap:20px;
-    margin:30px 0;
-}
-
-.carte{
-    background:white;
-    padding:20px;
-    border-radius:12px;
-    box-shadow:0 4px 10px rgba(0,0,0,0.1);
-}
-
-.carte h3{
-    color:#0b5ed7;
-    margin-bottom:10px;
-}
-
-.carte p{
-    font-size:28px;
-    font-weight:bold;
-}
-/* ===== Hero professionnel ===== */
 
 .hero{
     max-width:1200px;
-    margin:60px auto;
-    padding:40px;
+    margin:70px auto;
+    padding:30px;
     display:flex;
     align-items:center;
-    justify-content:space-between;
     gap:50px;
 }
+
 
 .hero-text{
     flex:1;
 }
 
+
 .hero-text h2{
-    font-size:38px;
+    font-size:45px;
     line-height:1.2;
     color:#111827;
-    margin-bottom:17px;
+    margin-bottom:20px;
 }
 
+
 .hero-text p{
-    font-size:20px;
-    color:#4b5563;
+    font-size:18px;
+    color:#555;
     line-height:1.6;
     margin-bottom:30px;
 }
 
+
+.btn{
+    display:inline-block;
+    background:#0b5ed7;
+    color:white;
+    padding:14px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+.btn:hover{
+    background:#0949a5;
+}
+
+
+.btn-second{
+    display:inline-block;
+    margin-left:15px;
+    padding:14px 28px;
+    border:1px solid #0b5ed7;
+    color:#0b5ed7;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+
+/* ===== IMAGE DASHBOARD ===== */
+
+
 .hero-image{
     flex:1;
-    height:300px;
     background:#eaf2ff;
+    padding:35px;
     border-radius:25px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:120px;
 }
 
-
-/* Adaptation téléphone */
-
-@media(max-width:768px){
-
-    .hero{
-        flex-direction:column;
-        text-align:center;
-    }
-
-    .hero-text h2{
-        font-size:34px;
-    }
-
-    .hero-image{
-        width:100%;
-    }
-
-}
-/* ===== Aperçu application CKV ===== */
 
 .dashboard-preview{
     background:white;
-    width:90%;
     padding:25px;
     border-radius:20px;
-    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
 }
+
+
+.dashboard-preview h3{
+    margin-bottom:20px;
+    color:#111827;
+}
+
 
 .box{
     background:#f5f7fa;
     padding:18px;
     margin:15px 0;
     border-radius:12px;
-    font-size:18px;
-    color:#333;
 }
+
 
 .box strong{
     display:block;
-    margin-top:8px;
-    font-size:28px;
     color:#0b5ed7;
+    font-size:22px;
+    margin-top:8px;
+}
+
+
+/* ===== SECTIONS ===== */
+
+
+.section,
+.confiance,
+.appel{
+    max-width:1200px;
+    margin:70px auto;
+    padding:30px;
+    text-align:center;
+}
+
+
+.section h2,
+.confiance h2,
+.appel h2{
+    font-size:34px;
+    margin-bottom:20px;
+    color:#111827;
+}
+
+
+.description{
+    color:#666;
+    margin-bottom:40px;
+}
+
+
+/* ===== CARTES ===== */
+
+
+.cartes{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+
+.carte{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+
+.carte h3{
+    color:#0b5ed7;
+    margin-bottom:15px;
+}
+
+
+.carte p{
+    color:#555;
+    font-size:16px;
+    line-height:1.5;
+}
+
+
+/* ===== APPEL FINAL ===== */
+
+
+.appel{
+    background:#0b5ed7;
+    color:white;
+    border-radius:20px;
+}
+
+
+.appel h2{
+    color:white;
+}
+
+
+.appel p{
+    margin-bottom:25px;
+}
+
+
+
+/* ===== FOOTER ===== */
+
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+
+footer h3{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+
+
+/* ===== MOBILE ===== */
+
+
+@media(max-width:900px){
+
+    header{
+        padding:20px;
+    }
+
+
+    .navbar,
+    .hero{
+        flex-direction:column;
+    }
+
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+
+    .hero-text h2{
+        font-size:34px;
+    }
+
+
+    .cartes{
+        grid-template-columns:1fr;
+    }
+
 }
