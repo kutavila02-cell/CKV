@@ -1,80 +1,122 @@
-nav {
-    background: white;
-    padding: 15px;
-    text-align: center;
+/* ===== Réglages généraux ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-nav a {
-    text-decoration: none;
-    color: #0b5ed7;
-    margin: 0 15px;
-    font-weight: bold;
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fa;
+    color:#333;
 }
 
-nav a:hover {
-    text-decoration: underline;
-}
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f7f9fc;
-    color: #333;
-    text-align: center;
+/* ===== En-tête ===== */
+
+header{
+    background:#0b5ed7;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
 }
 
-header {
-    padding: 70px 20px;
-    background: #0b5ed7;
-    color: white;
+header h1{
+    font-size:48px;
+    margin-bottom:10px;
 }
 
-header h1 {
-    font-size: 50px;
-    margin-bottom: 10px;
+header p{
+    font-size:18px;
 }
 
-header h2 {
-    font-size: 28px;
+/* ===== Menu ===== */
+
+nav{
+    margin-top:20px;
 }
 
-header p {
-    font-size: 18px;
-    max-width: 600px;
-    margin: 20px auto;
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    font-size:17px;
 }
 
-button {
-    background: white;
-    color: #0b5ed7;
-    border: none;
-    padding: 15px 35px;
-    font-size: 18px;
-    border-radius: 30px;
-    cursor: pointer;
+nav a:hover{
+    text-decoration:underline;
 }
 
-button:hover {
-    opacity: 0.8;
+/* ===== Sections ===== */
+
+section{
+    max-width:1000px;
+    margin:40px auto;
+    padding:20px;
 }
 
-section {
-    padding: 50px 20px;
+/* ===== Boutons ===== */
+
+button,
+.btn{
+    display:inline-block;
+    background:#0b5ed7;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    text-decoration:none;
+    cursor:pointer;
+    font-size:16px;
 }
 
-section div {
-    background: white;
-    margin: 20px auto;
-    padding: 25px;
-    max-width: 500px;
-    border-radius: 15px;
+button:hover,
+.btn:hover{
+    background:#0949a5;
 }
 
-h3 {
-    color: #0b5ed7;
+/* ===== Formulaires ===== */
+
+form{
+    max-width:450px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
 }
 
-footer {
-    padding: 20px;
-    background: #222;
-    color: white;
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#0b5ed7;
+}
+
+/* ===== Cartes ===== */
+
+.carte{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== Pied de page ===== */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
 }
