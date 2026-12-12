@@ -6,28 +6,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>CKV - Produits</title>
+<title>Produits | CKV</title>
 
 <link rel="stylesheet" href="style.css">
 
 </head>
 
 
-<body>
+<body class="dashboard-page">
 
 
-<div class="app">
-
+<div class="dashboard">
 
 
 <!-- MENU -->
 
 <aside class="sidebar">
 
-
 <div class="brand">
 
-<h2>CKV</h2>
+<h1>CKV</h1>
 
 <p>
 Gestion intelligente
@@ -36,53 +34,35 @@ Gestion intelligente
 </div>
 
 
-
 <nav>
 
 <a href="dashboard.html">
 🏠 Tableau de bord
 </a>
 
-
 <a href="produits.html" class="active">
 📦 Produits
 </a>
 
-
-<a href="#">
-👥 Clients
-</a>
-
-
-<a href="#">
+<a href="ventes.html">
 🛒 Ventes
 </a>
 
-
-<a href="#">
-🧾 Factures
+<a href="clients.html">
+👥 Clients
 </a>
 
-
-<a href="#">
-💰 Dépenses
+<a href="stock.html">
+🏪 Stock
 </a>
 
-
-<a href="#">
-📊 Rapports
+<a href="fournisseurs.html">
+🚚 Fournisseurs
 </a>
 
-
-<a href="#">
-🤖 Assistant IA
-</a>
-
-
-<a href="#">
+<a href="parametres.html">
 ⚙️ Paramètres
 </a>
-
 
 </nav>
 
@@ -92,35 +72,28 @@ Gestion intelligente
 
 
 
-
-
 <!-- CONTENU -->
 
-
-<main class="dashboard-content">
-
+<main class="main">
 
 
 <header class="topbar">
 
-
 <div>
 
-<h1>
-Gestion des produits 📦
-</h1>
-
+<h2>
+Produits
+</h2>
 
 <p>
-Ajoutez, modifiez et contrôlez votre stock.
+Gérez votre catalogue facilement
 </p>
-
 
 </div>
 
 
 <button>
-+ Nouveau produit
++ Ajouter un produit
 </button>
 
 
@@ -129,45 +102,34 @@ Ajoutez, modifiez et contrôlez votre stock.
 
 
 
+<section class="product-tools">
 
 
-
-<!-- FORMULAIRE -->
-
-
-<section class="activity">
-
-
-<h2>
-Ajouter un produit
-</h2>
+<input 
+type="search"
+placeholder="Rechercher un produit..."
+>
 
 
+<select>
 
-<div class="product-form">
+<option>
+Toutes les catégories
+</option>
 
+<option>
+Vêtements
+</option>
 
-<input type="text" placeholder="Nom du produit">
+<option>
+Alimentation
+</option>
 
+<option>
+Electronique
+</option>
 
-<input type="text" placeholder="Catégorie">
-
-
-<input type="number" placeholder="Prix d'achat">
-
-
-<input type="number" placeholder="Prix de vente">
-
-
-<input type="number" placeholder="Quantité en stock">
-
-
-<button>
-Enregistrer le produit
-</button>
-
-
-</div>
+</select>
 
 
 </section>
@@ -175,215 +137,129 @@ Enregistrer le produit
 
 
 
+<section class="product-table">
 
 
+<table>
 
 
-<!-- STOCK -->
+<thead>
 
+<tr>
 
-<section class="activity">
-
-
-<h2>
-Stock des produits
-</h2>
-
-
-
-<div class="table">
-
-
-
-<div class="row">
-
-<b>
+<th>
 Produit
-</b>
+</th>
 
-<b>
-Prix vente
-</b>
+<th>
+Catégorie
+</th>
 
-<b>
+<th>
+Prix
+</th>
+
+<th>
 Stock
-</b>
+</th>
 
+<th>
+Action
+</th>
 
-</div>
+</tr>
 
-
-
-
-
-<div class="row">
-
-
-<span>
-Ordinateur HP
-</span>
-
-
-<span>
-650 $
-</span>
-
-
-<span>
-12 unités
-</span>
-
-
-</div>
+</thead>
 
 
 
+<tbody>
 
 
+<tr>
 
-
-<div class="row">
-
-
-<span>
+<td>
 Téléphone Samsung
-</span>
+</td>
 
+<td>
+Electronique
+</td>
 
-<span>
-300 $
-</span>
+<td>
+250 $
+</td>
 
+<td>
+15
+</td>
 
-<span>
-5 unités ⚠️
-</span>
+<td>
+✏️ Modifier | 🗑 Supprimer
+</td>
 
-
-</div>
-
-
-
-
-
-
-
-
-<div class="row">
-
-
-<span>
-Accessoires téléphone
-</span>
-
-
-<span>
-20 $
-</span>
-
-
-<span>
-85 unités
-</span>
-
-
-</div>
+</tr>
 
 
 
+<tr>
 
-</div>
+<td>
+Chaussures
+</td>
 
+<td>
+Mode
+</td>
 
+<td>
+45 $
+</td>
 
-</section>
+<td>
+30
+</td>
 
+<td>
+✏️ Modifier | 🗑 Supprimer
+</td>
 
-
-
-
-
-
-<!-- RESUME -->
-
-
-<section class="dashboard-grid">
-
-
-<div class="panel">
-
-
-<h2>
-📦 Total produits
-</h2>
-
-
-<strong>
-320
-</strong>
-
-
-<p>
-Produits enregistrés
-</p>
-
-
-</div>
+</tr>
 
 
 
+<tr>
 
+<td>
+Ordinateur portable
+</td>
 
-<div class="panel">
+<td>
+Electronique
+</td>
 
+<td>
+600 $
+</td>
 
-<h2>
-⚠️ Stock faible
-</h2>
-
-
-<strong>
+<td>
 8
-</strong>
+</td>
+
+<td>
+✏️ Modifier | 🗑 Supprimer
+</td>
+
+</tr>
 
 
-<p>
-Produits à commander
-</p>
+</tbody>
 
 
-</div>
-
-
-
-
-
-
-<div class="panel">
-
-
-<h2>
-💰 Valeur stock
-</h2>
-
-
-<strong>
-25 000 $
-</strong>
-
-
-<p>
-Valeur totale
-</p>
-
-
-</div>
-
+</table>
 
 
 </section>
-
-
 
 
 
@@ -391,11 +267,6 @@ Valeur totale
 
 
 </div>
-
-
-
-
-<script src="script.js"></script>
 
 
 </body>
