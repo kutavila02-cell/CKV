@@ -165,3 +165,186 @@ function deleteProduct(index){
 
 
 }
+// ===== CKV GESTION PRODUITS =====
+
+
+let produits = JSON.parse(localStorage.getItem("produits")) || [];
+
+
+
+// Afficher les produits
+
+function afficherProduits(){
+
+
+    let liste = document.getElementById("productList");
+
+
+    if(!liste) return;
+
+
+    liste.innerHTML = "";
+
+
+    produits.forEach((produit, index)=>{
+
+
+        let ligne = document.createElement("tr");
+
+
+        ligne.innerHTML = `
+
+        <td>${produit.nom}</td>
+
+        <td>${produit.categorie}</td>
+
+        <td>${produit.prix} $</td>
+
+        <td>${produit.stock}</td>
+
+        <td>
+
+        <button onclick="supprimerProduit(${index})">
+        Supprimer
+        </button>
+
+        </td>
+
+        `;
+
+
+        liste.appendChild(ligne);
+
+
+    });
+
+
+}
+
+
+
+
+// Ajouter un produit
+
+function ajouterProduit(){
+
+
+    let nom = document.getElementById("nomProduit").value;
+
+    let categorie = document.getElementById("categorieProduit").value;
+
+    let prix = document.getElementById("prixProduit").value;
+
+    let stock = document.getElementById("stockProduit").value;
+
+
+
+    if(nom==="" || prix==="" || stock===""){
+
+        alert("Veuillez remplir les informations");
+
+        return;
+
+    }
+
+
+
+    let nouveauProduit = {
+
+        nom:nom,
+
+        categorie:categorie,
+
+        prix:prix,
+
+        stock:stock
+
+    };
+
+
+
+    produits.push(nouveauProduit);
+
+
+
+    localStorage.setItem(
+        "produits",
+        JSON.stringify(produits)
+    );
+
+
+
+    afficherProduits();
+
+
+
+    alert("Produit ajouté avec succès");
+
+}
+
+
+
+// Supprimer un produit
+
+function supprimerProduit(index){
+
+
+    produits.splice(index,1);
+
+
+    localStorage.setItem(
+        "produits",
+        JSON.stringify(produits)
+    );
+
+
+    afficherProduits();
+
+
+}
+
+
+
+
+// Recherche
+
+function rechercherProduit(){
+
+
+    let recherche =
+    document.getElementById("rechercheProduit").value.toLowerCase();
+
+
+
+    let lignes =
+    document.querySelectorAll("#productList tr");
+
+
+
+    lignes.forEach(ligne=>{
+
+
+        ligne.style.display =
+        ligne.textContent.toLowerCase().includes(recherche)
+        ? ""
+        : "none";
+
+
+    });
+
+
+}
+
+
+
+
+
+// Charger automatiquement
+
+document.addEventListener(
+"DOMContentLoaded",
+()=>{
+
+    afficherProduits();
+
+});
