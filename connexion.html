@@ -1,37 +1,95 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CKV</title>
+    <title>Connexion | CKV</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="login-page">
 
-<header>
-    <h1>CKV</h1>
-    <p>La plateforme intelligente pour les commerçants et les PME.</p>
+<div class="login-container">
 
-    <nav>
-        <a href="index.html">Accueil</a>
-        <a href="connexion.html">Connexion</a>
-        <a href="inscription.html">Créer un compte</a>
-    </nav>
-</header>
+    <!-- Partie gauche -->
+    <div class="login-left">
 
-<section class="hero">
-    <h2>Gérez votre activité simplement.</h2>
+        <h1>CKV</h1>
 
-    <p>
-        Facturation, clients, ventes, dépenses, stock et statistiques
-        réunis dans une seule application.
-    </p>
+        <h2>Bienvenue !</h2>
 
-    <a href="inscription.html" class="btn">
-        Commencer gratuitement
-    </a>
-</section>
+        <p>
+            Connectez-vous à votre espace de gestion et pilotez votre entreprise
+            depuis une plateforme moderne, simple et sécurisée.
+        </p>
+
+        <div class="login-features">
+
+            <div>📦 Gestion des produits</div>
+            <div>🛒 Gestion des ventes</div>
+            <div>👥 Gestion des clients</div>
+            <div>📊 Tableau de bord intelligent</div>
+
+        </div>
+
+    </div>
+
+    <!-- Partie droite -->
+
+    <div class="login-card">
+
+        <h2>Connexion</h2>
+
+        <p>
+            Accédez à votre espace CKV.
+        </p>
+
+        <form action="dashboard.html">
+
+            <div class="form-group">
+
+                <label>Adresse e-mail</label>
+
+                <input
+                    type="email"
+                    placeholder="nom@entreprise.com"
+                    required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Mot de passe</label>
+
+                <input
+                    type="password"
+                    placeholder="Votre mot de passe"
+                    required>
+
+            </div>
+
+            <button class="btn-register">
+                Se connecter
+            </button>
+
+        </form>
+
+        <p class="login-link">
+
+            Vous n'avez pas encore de compte ?
+
+            <a href="inscription.html">
+                Créer un compte
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
 
 </body>
+
 </html>
