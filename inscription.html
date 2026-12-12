@@ -1,37 +1,83 @@
-<form action="dashboard.html" class="register-form">
+<!DOCTYPE html>
+<html lang="fr">
 
-    <h2>Créer votre compte</h2>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Créer un compte | CKV</title>
 
-    <p class="subtitle">
-        Commencez gratuitement et développez votre entreprise avec CKV.
-    </p>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <div class="form-group">
-        <label>Nom complet</label>
-        <input type="text" placeholder="Ex : Christelle Kuta" required>
+<body class="register-page">
+
+<div class="register-container">
+
+    <div class="register-card">
+
+        <div class="logo-register">
+            <h1>CKV</h1>
+        </div>
+
+        <h2>Créer votre compte</h2>
+
+        <p class="subtitle">
+            Commencez gratuitement et développez votre entreprise avec CKV.
+        </p>
+
+        <form action="dashboard.html">
+
+            <div class="form-group">
+                <label>Nom complet</label>
+                <input
+                    type="text"
+                    placeholder="Ex : Christelle Kuta"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label>Adresse e-mail</label>
+                <input
+                    type="email"
+                    placeholder="nom@entreprise.com"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label>Entreprise <span>(Facultatif)</span></label>
+                <input
+                    type="text"
+                    placeholder="Nom de votre entreprise">
+            </div>
+
+            <div class="form-group">
+                <label>Mot de passe</label>
+                <input
+                    type="password"
+                    placeholder="Minimum 8 caractères"
+                    required>
+            </div>
+
+            <button type="submit" class="btn-register">
+                Créer mon compte gratuitement
+            </button>
+
+        </form>
+
+        <p class="terms">
+            En créant un compte, vous acceptez les Conditions d'utilisation
+            et la Politique de confidentialité de CKV.
+        </p>
+
+        <p class="login-link">
+            Vous avez déjà un compte ?
+            <a href="connexion.html">Se connecter</a>
+        </p>
+
     </div>
 
-    <div class="form-group">
-        <label>Adresse e-mail</label>
-        <input type="email" placeholder="nom@entreprise.com" required>
-    </div>
+</div>
 
-    <div class="form-group">
-        <label>Entreprise <span>(Facultatif)</span></label>
-        <input type="text" placeholder="Nom de votre entreprise">
-    </div>
+</body>
 
-    <div class="form-group">
-        <label>Mot de passe</label>
-        <input type="password" placeholder="Minimum 8 caractères" required>
-    </div>
-
-    <button type="submit" class="btn-register">
-        Créer mon compte gratuitement
-    </button>
-
-    <p class="terms">
-        En créant un compte, vous acceptez les Conditions d'utilisation et la Politique de confidentialité de CKV.
-    </p>
-
-</form>
+</html>
