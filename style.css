@@ -1451,3 +1451,45 @@ body.register-page{
     margin-top:10px;
 
 }
+/* ========================= */
+/* NAVBAR PAGE ACCUEIL CKV   */
+/* ========================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:white;
+}
+
+
+header .logo{
+    display:flex;
+    align-items:center;
+}
+
+
+header .logo img{
+    width:120px;
+    height:auto;
+}
+
+
+header nav{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+
+header nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+
+header nav a:hover{
+    color:#2563eb;
+}
