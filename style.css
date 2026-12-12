@@ -1253,3 +1253,122 @@ body.register-page{
 }
 
 }
+/* ========================= */
+/*        PRODUITS CKV       */
+/* ========================= */
+
+
+.product-tools{
+
+    display:flex;
+    gap:20px;
+    margin-top:30px;
+    margin-bottom:25px;
+
+}
+
+
+.product-tools input,
+.product-tools select{
+
+    background:white;
+    border:1px solid #ddd;
+    padding:15px;
+    border-radius:12px;
+    font-size:15px;
+
+}
+
+
+.product-tools input{
+
+    flex:1;
+
+}
+
+
+
+/* TABLE PRODUITS */
+
+.product-table{
+
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+}
+
+
+
+.product-table table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+
+
+.product-table th{
+
+    text-align:left;
+    padding:18px;
+    background:#f5f7fb;
+    color:#555;
+
+}
+
+
+
+.product-table td{
+
+    padding:18px;
+    border-bottom:1px solid #eee;
+
+}
+
+
+
+.product-table tr:hover{
+
+    background:#f8fafc;
+
+}
+
+
+
+/* BOUTON AJOUT PRODUIT */
+
+.topbar button{
+
+    transition:.3s;
+
+}
+
+
+.topbar button:hover{
+
+    transform:translateY(-2px);
+    background:#1d4ed8;
+
+}
+
+
+
+@media(max-width:800px){
+
+.product-tools{
+
+    flex-direction:column;
+
+}
+
+
+.product-table{
+
+    overflow-x:auto;
+
+}
+
+}
