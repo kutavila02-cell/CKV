@@ -6,27 +6,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>CKV - Dashboard</title>
+<title>Dashboard | CKV</title>
 
 <link rel="stylesheet" href="style.css">
 
 </head>
 
 
-<body>
+<body class="dashboard-page">
 
 
-<div class="app">
+<div class="dashboard">
 
 
-<!-- SIDEBAR -->
+<!-- MENU GAUCHE -->
 
 <aside class="sidebar">
 
-
 <div class="brand">
 
-<h2>CKV</h2>
+<h1>CKV</h1>
 
 <p>
 Gestion intelligente
@@ -35,50 +34,33 @@ Gestion intelligente
 </div>
 
 
-
 <nav>
 
-<a href="#" class="active">
+<a href="dashboard.html" class="active">
 🏠 Tableau de bord
 </a>
 
-
-<a href="#">
+<a href="produits.html">
 📦 Produits
 </a>
 
-
-<a href="#">
-👥 Clients
-</a>
-
-
-<a href="#">
+<a href="ventes.html">
 🛒 Ventes
 </a>
 
-
-<a href="#">
-🧾 Factures
+<a href="clients.html">
+👥 Clients
 </a>
 
-
-<a href="#">
-💰 Dépenses
+<a href="stock.html">
+🏪 Stock
 </a>
 
-
-<a href="#">
-📊 Rapports
+<a href="fournisseurs.html">
+🚚 Fournisseurs
 </a>
 
-
-<a href="#">
-🤖 Assistant IA
-</a>
-
-
-<a href="#">
+<a href="parametres.html">
 ⚙️ Paramètres
 </a>
 
@@ -86,63 +68,33 @@ Gestion intelligente
 </nav>
 
 
-
 </aside>
 
 
 
+<!-- CONTENU -->
 
-
-<!-- CONTENU PRINCIPAL -->
-
-
-<main class="dashboard-content">
-
+<main class="main">
 
 
 <header class="topbar">
 
-
 <div>
 
-<h1>
-Bonjour Christelle 👋
-</h1>
-
+<h2>
+Bonjour 👋
+</h2>
 
 <p>
-Voici la situation de votre commerce aujourd'hui.
+Bienvenue dans votre espace CKV
 </p>
 
-
 </div>
 
 
-
-<div class="user-box">
-
-
-<div>
-🔔
-</div>
-
-
-<div>
-
-<strong>
-CKV Entreprise
-</strong>
-
-<br>
-
-<span>
-Administrateur
-</span>
-
-</div>
-
-
-</div>
+<button>
+Mon profil
+</button>
 
 
 </header>
@@ -150,120 +102,81 @@ Administrateur
 
 
 
-
-
-
-<!-- CARTES PRINCIPALES -->
-
-
 <section class="stats">
 
 
 <div class="stat-card">
 
-<span>
-💰
-</span>
-
-
 <h3>
 Chiffre d'affaires
 </h3>
-
 
 <strong>
 12 500 $
 </strong>
 
-
-<p>
-+12% ce mois
-</p>
-
 </div>
 
 
 
-
-
 <div class="stat-card">
-
-
-<span>
-🛒
-</span>
-
-
-<h3>
-Ventes
-</h3>
-
-
-<strong>
-245
-</strong>
-
-
-<p>
-Aujourd'hui : 18
-</p>
-
-
-</div>
-
-
-
-
-
-<div class="stat-card">
-
-
-<span>
-📦
-</span>
-
 
 <h3>
 Produits
 </h3>
 
-
 <strong>
-320
+245
 </strong>
 
-
-<p>
-Stock disponible
-</p>
-
-
 </div>
-
-
 
 
 
 <div class="stat-card">
 
-
-<span>
-📈
-</span>
-
-
 <h3>
-Bénéfices
+Clients
 </h3>
 
-
 <strong>
-4 200 $
+320
 </strong>
 
+</div>
+
+
+
+<div class="stat-card">
+
+<h3>
+Commandes
+</h3>
+
+<strong>
+86
+</strong>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="dashboard-content">
+
+
+<div class="box-dashboard">
+
+<h3>
+Dernières ventes
+</h3>
 
 <p>
-Après dépenses
+Aucune vente récente.
 </p>
 
 
@@ -271,367 +184,21 @@ Après dépenses
 
 
 
-</section>
-
-
-
-
-
-
-
-
-<!-- ZONE INFORMATIONS -->
-
-
-<section class="dashboard-grid">
-
-
-
-
-
-<div class="panel">
-
-
-<h2>
-⚠️ Alertes stock
-</h2>
-
-
-
-<div class="item">
-
-Téléphones Samsung
-
-<strong>
-5 restants
-</strong>
-
-</div>
-
-
-<div class="item">
-
-Ordinateurs HP
-
-<strong>
-3 restants
-</strong>
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-
-
-<div class="panel">
-
-
-<h2>
-🔥 Produits populaires
-</h2>
-
-
-<div class="item">
-
-iPhone
-
-<strong>
-85 ventes
-</strong>
-
-</div>
-
-
-<div class="item">
-
-Accessoires
-
-<strong>
-60 ventes
-</strong>
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-<div class="panel">
-
-
-<h2>
-👥 Clients récents
-</h2>
-
-
-<div class="item">
-
-Client A
-
-<strong>
-650 $
-</strong>
-
-</div>
-
-
-<div class="item">
-
-Client B
-
-<strong>
-300 $
-</strong>
-
-</div>
-
-
-</div>
-
-
-
-
-
-<div class="panel">
-
-
-<h2>
-💸 Dépenses
-</h2>
-
-
-<div class="item">
-
-Transport
-
-<strong>
-250 $
-</strong>
-
-</div>
-
-
-<div class="item">
-
-Fournisseurs
-
-<strong>
-900 $
-</strong>
-
-</div>
-
-
-</div>
-
-
-
-</section>
-
-
-
-
-
-
-
-
-
-<!-- VENTES RECENTES -->
-
-
-<section class="activity">
-
-
-<h2>
-🛒 Dernières ventes
-</h2>
-
-
-
-<div class="table">
-
-
-<div class="row">
-
-<b>
-Produit
-</b>
-
-
-<b>
-Client
-</b>
-
-
-<b>
-Montant
-</b>
-
-
-</div>
-
-
-
-
-
-<div class="row">
-
-<span>
-Ordinateur HP
-</span>
-
-
-<span>
-Client A
-</span>
-
-
-<span>
-650 $
-</span>
-
-
-</div>
-
-
-
-
-
-<div class="row">
-
-<span>
-Téléphone Samsung
-</span>
-
-
-<span>
-Client B
-</span>
-
-
-<span>
-300 $
-</span>
-
-
-</div>
-
-
-
-
-<div class="row">
-
-<span>
-Accessoires
-</span>
-
-
-<span>
-Client C
-</span>
-
-
-<span>
-120 $
-</span>
-
-
-</div>
-
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-
-
-
-
-<!-- IA -->
-
-
-<section class="ai-box">
-
-
-<h2>
-🤖 Assistant IA CKV
-</h2>
-
+<div class="box-dashboard">
+
+<h3>
+Stock faible
+</h3>
 
 <p>
-
-Votre stock de téléphones diminue rapidement.
-Pensez à commander de nouveaux produits cette semaine.
-
+Aucun produit en alerte.
 </p>
 
 
-<button>
-Analyser mon commerce
-</button>
+</div>
 
 
 </section>
-
-
-
-
-
-
-
-<!-- ACTIONS RAPIDES -->
-
-
-<section class="quick-actions">
-
-
-<h2>
-Actions rapides
-</h2>
-
-
-
-<button>
-+ Ajouter produit
-</button>
-
-
-<button>
-+ Nouvelle vente
-</button>
-
-
-<button>
-+ Ajouter client
-</button>
-
-
-<button>
-Créer facture
-</button>
-
-
-
-</section>
-
-
-
 
 
 
@@ -639,11 +206,6 @@ Créer facture
 
 
 </div>
-
-
-
-
-<script src="script.js"></script>
 
 
 </body>
