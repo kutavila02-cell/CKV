@@ -60,7 +60,6 @@ Gestion intelligente
 
 </nav>
 
-
 </aside>
 
 
@@ -83,8 +82,8 @@ Ajoutez un nouveau produit à votre catalogue
 
 </div>
 
-
 </header>
+
 
 
 
@@ -100,8 +99,11 @@ Ajoutez un nouveau produit à votre catalogue
 Nom du produit
 </label>
 
-<input type="text" placeholder="Ex : Téléphone Samsung">
-
+<input 
+id="productName"
+type="text"
+placeholder="Ex : Téléphone Samsung"
+required>
 
 </div>
 
@@ -113,8 +115,11 @@ Nom du produit
 Catégorie
 </label>
 
-<input type="text" placeholder="Ex : Electronique">
-
+<input 
+id="productCategory"
+type="text"
+placeholder="Ex : Electronique"
+required>
 
 </div>
 
@@ -126,8 +131,11 @@ Catégorie
 Prix
 </label>
 
-<input type="number" placeholder="Ex : 250">
-
+<input 
+id="productPrice"
+type="number"
+placeholder="Ex : 250"
+required>
 
 </div>
 
@@ -139,8 +147,11 @@ Prix
 Quantité en stock
 </label>
 
-<input type="number" placeholder="Ex : 20">
-
+<input 
+id="productStock"
+type="number"
+placeholder="Ex : 20"
+required>
 
 </div>
 
@@ -152,13 +163,16 @@ Quantité en stock
 Description
 </label>
 
-<textarea placeholder="Description du produit"></textarea>
+<textarea 
+id="productDescription"
+placeholder="Description du produit">
+</textarea>
 
 </div>
 
 
 
-<button class="btn-register">
+<button type="submit" class="btn-register">
 
 Enregistrer le produit
 
@@ -175,6 +189,10 @@ Enregistrer le produit
 
 
 </div>
+
+
+
+<script src="script.js"></script>
 
 
 </body>
