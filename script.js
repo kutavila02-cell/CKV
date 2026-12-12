@@ -1,73 +1,25 @@
-// ===== CKV PRODUITS =====
-
-
-function enregistrerProduit(){
-
-
-    let nom = document.getElementById("nomProduit").value;
-
-    let categorie = document.getElementById("categorie").value;
-
-    let prix = document.getElementById("prix").value;
-
-    let stock = document.getElementById("stock").value;
-
-
-
-    if(nom === "" || prix === "" || stock === ""){
-
-        alert("Veuillez remplir les informations du produit");
-
-        return;
-
-    }
-
-
-
-    let tableau = document.getElementById("listeProduits");
-
-
-
-    let ligne = document.createElement("div");
-
-
-    ligne.className = "row";
-
-
-    ligne.innerHTML = `
-
-        <span>${nom}</span>
-
-        <span>${prix} $</span>
-
-        <span>${stock} unités</span>
-
-    `;
-
-
-
-    tableau.appendChild(ligne);
-
-
-
-    alert("Produit ajouté avec succès");
-
-
-}
 // =============================
-// AJOUT PRODUIT CKV
+// CKV - GESTION DES PRODUITS
 // =============================
+
+
+// AJOUTER UN PRODUIT
 
 const productForm = document.getElementById("productForm");
 
+
 if (productForm) {
 
+
     productForm.addEventListener("submit", function(e){
+
 
         e.preventDefault();
 
 
+
         const product = {
+
 
             name: document.getElementById("productName").value,
 
@@ -79,24 +31,137 @@ if (productForm) {
 
             description: document.getElementById("productDescription").value
 
+
         };
 
 
-        let products = JSON.parse(localStorage.getItem("products")) || [];
+
+        let products = JSON.parse(
+            localStorage.getItem("products")
+        ) || [];
+
 
 
         products.push(product);
 
 
-        localStorage.setItem("products", JSON.stringify(products));
+
+        localStorage.setItem(
+            "products",
+            JSON.stringify(products)
+        );
+
 
 
         alert("Produit ajouté avec succès ✅");
 
 
+
         window.location.href = "produits.html";
 
 
+
     });
+
+
+}
+
+
+
+
+
+// AFFICHER LES PRODUITS
+
+
+const productList = document.getElementById("productList");
+
+
+if(productList){
+
+
+
+    let products = JSON.parse(
+        localStorage.getItem("products")
+    ) || [];
+
+
+
+    products.forEach(function(product,index){
+
+
+
+        let row = document.createElement("tr");
+
+
+
+        row.innerHTML = `
+
+
+        <td>${product.name}</td>
+
+
+        <td>${product.category}</td>
+
+
+        <td>${product.price} $</td>
+
+
+        <td>${product.stock}</td>
+
+
+        <td>
+
+        <button onclick="deleteProduct(${index})">
+        🗑 Supprimer
+        </button>
+
+
+        </td>
+
+
+        `;
+
+
+
+        productList.appendChild(row);
+
+
+
+    });
+
+
+
+}
+
+
+
+
+
+// SUPPRIMER UN PRODUIT
+
+
+function deleteProduct(index){
+
+
+    let products = JSON.parse(
+        localStorage.getItem("products")
+    ) || [];
+
+
+
+    products.splice(index,1);
+
+
+
+    localStorage.setItem(
+        "products",
+        JSON.stringify(products)
+    );
+
+
+
+    location.reload();
+
+
 
 }
