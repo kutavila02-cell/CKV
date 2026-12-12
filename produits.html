@@ -70,7 +70,9 @@ Gestion intelligente
 
 
 
+
 <main class="main">
+
 
 
 <header class="topbar">
@@ -78,7 +80,7 @@ Gestion intelligente
 <div>
 
 <h2>
-Produits
+Produits 📦
 </h2>
 
 <p>
@@ -88,12 +90,51 @@ Gérez votre catalogue facilement
 </div>
 
 
-<a href="ajouter-produit.html" class="nav-btn">
+<button class="nav-btn" onclick="ouvrirFormulaire()">
 + Ajouter un produit
-</a>
+</button>
 
 
 </header>
+
+
+
+
+
+
+
+<section class="product-form" id="formProduit">
+
+
+<h3>
+Nouveau produit
+</h3>
+
+
+
+<input id="nomProduit" type="text" placeholder="Nom du produit">
+
+
+<input id="categorieProduit" type="text" placeholder="Catégorie">
+
+
+<input id="prixProduit" type="number" placeholder="Prix de vente">
+
+
+<input id="stockProduit" type="number" placeholder="Quantité">
+
+
+<button onclick="ajouterProduit()">
+Enregistrer
+</button>
+
+
+
+</section>
+
+
+
+
 
 
 
@@ -103,14 +144,17 @@ Gérez votre catalogue facilement
 
 
 <input 
+id="rechercheProduit"
 type="search"
 placeholder="Rechercher un produit..."
+onkeyup="rechercherProduit()"
 >
 
 
-<select>
 
-<option>
+<select id="filtreCategorie" onchange="afficherProduits()">
+
+<option value="">
 Toutes les catégories
 </option>
 
@@ -130,6 +174,8 @@ Electronique
 
 
 </section>
+
+
 
 
 
@@ -189,6 +235,8 @@ Action
 
 
 </div>
+
+
 
 
 
