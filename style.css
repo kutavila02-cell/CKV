@@ -1372,3 +1372,82 @@ body.register-page{
 }
 
 }
+/* ========================= */
+/*   AJOUTER PRODUIT CKV     */
+/* ========================= */
+
+
+.add-product{
+
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+    margin-top:30px;
+    max-width:750px;
+
+}
+
+
+.add-product form{
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+}
+
+
+.add-product .form-group{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+
+.add-product label{
+
+    font-weight:600;
+    margin-bottom:8px;
+    color:#333;
+
+}
+
+
+.add-product input,
+.add-product textarea{
+
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    font-size:15px;
+    font-family:Arial, sans-serif;
+
+}
+
+
+.add-product textarea{
+
+    height:120px;
+    resize:none;
+
+}
+
+
+.add-product input:focus,
+.add-product textarea:focus{
+
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 8px rgba(37,99,235,.15);
+
+}
+
+
+.add-product .btn-register{
+
+    width:220px;
+    margin-top:10px;
+
+}
